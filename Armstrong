@@ -1,0 +1,31 @@
+#include<stdio.h>
+#include<math.h>
+int main()
+{
+	int num=0,temp=0,temp1=0,count=0,sum=0,rem=0;
+	printf("Enter a number: ");
+	scanf("%d",&num);
+	temp= num;
+	temp1=num;
+	while(num>0)
+{
+	num=num/10;
+	count++;
+}
+  printf("\n No of digits=%d",count);
+  while(temp>0)
+  {
+  	rem=temp%10;
+  	sum=sum+pow(rem,count);
+  	temp=temp/10;
+  }
+  if (temp1==sum)
+  {
+  	printf("no is armstong",temp1);
+  }
+  else 
+  {
+  	printf("no is not armstrong",temp1);
+  }
+  return 0;
+}
